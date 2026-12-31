@@ -13,3 +13,8 @@ class ChatState(BaseModel):
 class SummaryOutput(BaseModel):
     updated_summary: str
     key_facts: List[str] = []
+
+
+# messages: Annotated[list[AnyMessage], add_messages] = []
+# list[AnyMessage]: Holds a list of LangChain message objects (like HumanMessage, AIMessage, SystemMessage).
+# add_messages: A built-in LangGraph reducer function. Instead of overwriting the messages list when a node returns new messages, it appends them (and updates existing messages if they share an ID).
